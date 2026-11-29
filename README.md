@@ -45,7 +45,7 @@ own cart for you (D-26/D-30). Nothing else ever writes to your cart.
   - From a checkout, the two packages are `dist/` and `dist-firefox/`.
 - Publishing: [`agent/PUBLISHING.md`](agent/PUBLISHING.md) — what each browser store costs
   (only Chrome charges: US$5 once) and what to put in front of a reviewer
-- License: TBD (all rights reserved by the repository owner until decided)
+- License: [MIT](LICENSE)
 
 ## Why "بز خر"?
 

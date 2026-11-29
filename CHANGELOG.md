@@ -6,6 +6,11 @@ All notable changes to BozKhar are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- The project is now licensed under the MIT License (`LICENSE`); package
+  metadata and both READMEs point to it.
+
 ## [0.8.0] - 2026-10-29
 
 ### Added
